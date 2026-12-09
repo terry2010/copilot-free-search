@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "free-search",
+  "version": "0.1.0",
+  "description": "Zero-config web search, page fetch, and live engine health probes. 25 keyless engines with failure-aware fallback and consensus fan-out \u2014 no API key, no account, works with any model.",
+  "author": {
+    "name": "terry2010"
+  },
+  "repository": "https://github.com/terry2010/copilot-free-search",
+  "homepage": "https://github.com/terry2010/copilot-free-search",
+  "license": "MIT",
+  "keywords": [
+    "web-search",
+    "mcp",
+    "free",
+    "keyless",
+    "consensus",
+    "fetch"
+  ]
+}
