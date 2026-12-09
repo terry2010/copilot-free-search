@@ -32,3 +32,19 @@ Plus a bundled **consensus-search skill** teaching the agent when multi-engine v
 Consensus favors established pages (new pages can't be multi-indexed yet); index freshness is inherited from public indexes like all search; keyless engines get soft-banned routinely — the fallback chain routes around it, but paid dedicated indexes win on hard queries.
 
 Part of the [free-search family](https://github.com/terry2010/free-search): CLI, MCP servers, opencode/pi plugins. MIT licensed.
+
+## Debug log (optional, off by default)
+
+The server can write a local JSONL evidence log (server starts, every search/fetch call, engine outcomes, timing). It never affects what the model sees — the toggle is entirely server-side.
+
+```bash
+# easiest — no install needed, npx just flips a shared config file:
+npx free-mcp-search log on       # prints the log folder (~/.free-search/logs/)
+npx free-mcp-search log status
+npx free-mcp-search log off      # default
+
+# or write the config directly (same mechanism, zero dependencies):
+mkdir -p ~/.free-search && echo '{"debugLog": true}' > ~/.free-search/config.json
+```
+
+One toggle covers every host (Copilot/Claude/Cursor/opencode/pi/...) — it is read by the server at startup, not per-plugin. Restart your host after toggling.
