@@ -1,0 +1,30 @@
+# copilot-free-search
+
+> GitHub Copilot CLI plugin for keyless multi-engine web search — free search/fetch/probe tools, no API keys. Part of the free-search family.
+
+In plain words: this plugin gives GitHub Copilot CLI real web search for free. Copilot CLI ships a built-in web_fetch but no web search — this plugin is the only search capability on the table.
+
+## Install
+
+- `copilot plugin install terry2010/copilot-free-search`
+- Verify: `copilot plugin list` shows free-search; `copilot mcp list` shows it under Plugin servers
+
+## Use
+
+- Tools appear as `free-search-search`, `free-search-fetch`, `free-search-probe` (server-prefixed)
+- Permissions are per-directory: first use in a new directory triggers an approval prompt; headless runs can use `--allow-all`
+- Works with BYOK local models (e.g. omlx) — zero cloud quota needed for the search layer
+
+## Key facts
+
+- 25 keyless engines; engines that soft-block or rate-limit cool down automatically
+- Fan-out mode (`all=true` / engine "all") queries several engines at once and ranks consensus results first
+- Honors HTTP_PROXY/HTTPS_PROXY/NO_PROXY (incl. lowercase) for engine traffic — required in CN-style networks
+- Live per-engine health probe built in — ask the agent which search engines are alive in your network
+- Zero telemetry, zero accounts, zero keys for the keyless tier; optional engine keys only widen coverage
+
+## Family links
+
+- https://github.com/terry2010/free-mcp-search — stdio MCP server shell
+- https://github.com/terry2010/free-search-core — shared engine-chain library
+- https://github.com/terry2010/free-search-cli — terminal CLI shell
