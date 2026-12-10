@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "free-search",
   "version": "0.2.4",
-  "description": "Zero-config web search, page fetch, and live engine health probes. 25 keyless engines with failure-aware fallback and consensus fan-out \u2014 no API key, no account, works with any model.",
+  "description": "Zero-config web search, page fetch, and live engine health probes. 25 keyless engines with failure-aware fallback and consensus fan-out — no API key, no account, works with any model.",
   "author": {
     "name": "terry2010"
   },
@@ -11,10 +11,20 @@
   "license": "MIT",
   "keywords": [
     "web-search",
+    "search",
     "mcp",
     "free",
     "keyless",
+    "no-api-key",
     "consensus",
-    "fetch"
+    "fetch",
+    "webfetch",
+    "multi-engine",
+    "research",
+    "news",
+    "tavily-alternative",
+    "serpapi-alternative",
+    "llm-tools",
+    "agent-tools"
   ]
 }
