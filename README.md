@@ -15,16 +15,19 @@ Requires Node.js — the MCP server runs via `npx -y free-mcp-search`. Agent Plu
 
 | Tool | What it does |
 |---|---|
-| `free_search` | Web search across 25 keyless engines. Default: failure-aware fallback chain. Pin one with `engine`, or `engine: "all"` for **parallel fan-out with consensus-ranked results** — URLs confirmed by multiple independent engines rank higher. |
-| `free_fetch` | Fetch any URL → clean markdown of the main content. |
-| `free_search_test` | Live probe: per-engine latency, result counts, failure classes (quota/bot-wall/region). |
+| `search` | Web search across 25 keyless engines. Default: failure-aware fallback chain. Pin one with `engine`, or `engine: "all"` for **parallel fan-out with consensus-ranked results** — URLs confirmed by multiple independent engines rank higher. |
+| `fetch` | Fetch any URL → clean markdown of the main content. |
+| `probe` | Live probe: per-engine latency, result counts, failure classes (quota/bot-wall/region). |
 
 Plus a bundled **consensus-search skill** teaching the agent when multi-engine verification matters (API signatures, version facts) — and when it's the wrong tool (breaking news: consensus structurally favors established pages).
+
+
+*Tool names above are the wire names; Copilot CLI renders them as `free-search-<tool>`.*
 
 ## Why use this when Claude Code has WebSearch?
 
 - **Consensus** — WebSearch is one backend. It can't answer "how many independent engines agree on this?"
-- **Failure transparency** — `free_search_test` shows the live battlefield: which engines are rate-limited, bot-walled or healthy right now.
+- **Failure transparency** — `probe` shows the live battlefield: which engines are rate-limited, bot-walled or healthy right now.
 - **Zero keys forever** — no account, no quota anxiety, no vendor relationship.
 
 ## Honest limitations
