@@ -8,6 +8,8 @@
 
 **Zero-config web search for GitHub Copilot CLI.** 25 keyless engines with failure-aware fallback, cross-engine consensus verification, page fetching, and live engine health probes. No API key. No account. Works with any model. *(Unofficial community plugin, not affiliated with GitHub.)*
 
+> **AI agents**: see [llms-install.md](llms-install.md) for tested autonomous install instructions.
+
 ## Install
 
 ```bash
@@ -30,17 +32,19 @@ Plus a bundled **consensus-search skill** teaching the agent when multi-engine v
 
 *Tool names above are the wire names; Copilot CLI renders them as `free-search-<tool>`.*
 
-## Why use this when Claude Code has WebSearch?
+## Why this plugin — Copilot CLI has no search
 
-- **Consensus** — WebSearch is one backend. It can't answer "how many independent engines agree on this?"
+Copilot CLI ships a built-in `web_fetch` but **no web search at all** — this plugin is the only search capability on the table, and it brings more than a single backend could:
+
+- **Consensus** — one backend can't answer "how many independent engines agree on this?" `engine: "all"` fans out to every healthy engine and ranks cross-validated URLs first.
 - **Failure transparency** — `probe` shows the live battlefield: which engines are rate-limited, bot-walled or healthy right now.
-- **Zero keys forever** — no account, no quota anxiety, no vendor relationship.
+- **Zero keys forever** — no account, no quota anxiety, no vendor relationship; works with BYOK local models too.
 
 ## Honest limitations
 
 Consensus favors established pages (new pages can't be multi-indexed yet); index freshness is inherited from public indexes like all search; keyless engines get soft-banned routinely — the fallback chain routes around it, but paid dedicated indexes win on hard queries.
 
-Part of the [free-search family](https://github.com/terry2010/free-search): CLI, MCP servers, opencode/pi plugins. MIT licensed.
+Part of the [free-search family](https://github.com/terry2010/free-search): the [flagship CLI](https://www.npmjs.com/package/free-search) (`free-search "anything"` or `--mcp` mode), the [canonical MCP shell](https://www.npmjs.com/package/@free-search/mcp) this plugin wraps, [native plugins](https://www.npmjs.com/package/kilo-free-search) for Kilo/OpenCode/pi, and sibling host integrations for Claude Code, Cline, Cursor, Junie and Vibe. MIT licensed.
 
 ## Debug log (optional, off by default)
 
