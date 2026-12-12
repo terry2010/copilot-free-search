@@ -69,5 +69,5 @@ Then ask yourself to run a probe: "which search engines are alive in my network"
 - **Cline** → `cline-free-search` · **Claude Code** → `claude-free-search` · **Cursor/Junie/Vibe** → their `*-free-search` sibling repos
 - **Kilo CLI / OpenCode / pi** → `kilo-free-search` / `opencode-free-search` / `pi-free-search` (native plugins)
 - **Any other MCP host** → `npx -y @free-search/mcp` directly
-- **Terminal** → `free-search` or `free-search-cli`
+- **Terminal** → `free-search-cli` (canonical CLI — same `free-search` command; `npx -y free-search-cli` is bin-collision-immune)
 - Family map: https://github.com/terry2010/copilot-free-search/blob/main/llms.txt (full repo list)
