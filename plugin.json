@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "free-search",
-  "version": "0.2.10",
+  "version": "0.2.11",
   "description": "Zero-config web search, page fetch, and live engine health probes. 25 keyless engines with failure-aware fallback and consensus fan-out — no API key, no account, works with any model.",
   "author": {
     "name": "terry2010"
@@ -18,10 +18,7 @@
     "consensus",
     "fetch",
     "multi-engine",
-    "tavily-alternative",
     "research",
-    "nodejs",
-    "javascript",
     "agent-plugin"
   ]
 }
