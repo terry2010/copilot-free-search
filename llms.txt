@@ -40,6 +40,7 @@ This plugin exposes **bare names** `search` / `fetch` / `probe` via `FS_TOOL_*` 
 - Debug log (off by default): `npx @free-search/mcp@0.5.2 log on|status|off` or `{"debugLog": true}` in `~/.free-search/config.json` — one toggle covers every host
 - Live per-engine health probe built in — ask the agent which search engines are alive in your network
 - Zero telemetry, zero accounts, zero keys for the keyless tier; optional engine keys only widen coverage
+- Data routing: queries go to named third-party endpoints — full per-engine endpoint list in README "Data routing — where your queries go"; keyed engines stay off unless you set their env keys
 
 ## Family links
 
