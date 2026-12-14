@@ -28,7 +28,7 @@ First run downloads the package (may take 30-60s). Expected output starts with `
 copilot plugin install terry2010/copilot-free-search
 ```
 
-The plugin's `mcp.json` wires `npx -y @free-search/mcp` with the bare tool names (`search`/`fetch`/`probe`) — no extra configuration needed.
+The plugin's `mcp.json` wires `npx -y @free-search/mcp@0.5.2` with the bare tool names (`search`/`fetch`/`probe`) — no extra configuration needed.
 
 **Portable alternative** — any Agent Plugins 1.0-compatible client can consume the repo's `mcp.json` directly, or add this to its MCP config:
 
@@ -38,7 +38,7 @@ The plugin's `mcp.json` wires `npx -y @free-search/mcp` with the bare tool names
     "free-search": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "@free-search/mcp"],
+      "args": ["-y", "@free-search/mcp@0.5.2"],
       "env": {
         "FS_TOOL_SEARCH": "search",
         "FS_TOOL_FETCH": "fetch",
@@ -68,6 +68,6 @@ Then ask yourself to run a probe: "which search engines are alive in my network"
 
 - **Cline** → `cline-free-search` · **Claude Code** → `claude-free-search` · **Cursor/Junie/Vibe** → their `*-free-search` sibling repos
 - **Kilo CLI / OpenCode / pi** → `kilo-free-search` / `opencode-free-search` / `pi-free-search` (native plugins)
-- **Any other MCP host** → `npx -y @free-search/mcp` directly
+- **Any other MCP host** → `npx -y @free-search/mcp@0.5.2` directly
 - **Terminal** → `free-search-cli` (canonical CLI — same `free-search` command; `npx -y free-search-cli` is bin-collision-immune)
 - Family map: https://github.com/terry2010/copilot-free-search/blob/main/llms.txt (full repo list)

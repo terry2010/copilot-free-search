@@ -16,7 +16,7 @@
 copilot plugin install terry2010/copilot-free-search
 ```
 
-Requires Node.js — the MCP server runs via `npx -y @free-search/mcp` (canonical shell). Agent Plugins 1.0 portable format; also installable in any compatible client.
+Requires Node.js — the MCP server runs via `npx -y @free-search/mcp@0.5.2` (canonical shell). Agent Plugins 1.0 portable format; also installable in any compatible client.
 
 
 ## What you get
@@ -52,9 +52,9 @@ The server can write a local JSONL evidence log (server starts, every search/fet
 
 ```bash
 # easiest — no install needed, npx just flips a shared config file:
-npx @free-search/mcp log on       # prints the log folder (~/.free-search/logs/)
-npx @free-search/mcp log status
-npx @free-search/mcp log off      # default
+npx @free-search/mcp@0.5.2 log on       # prints the log folder (~/.free-search/logs/)
+npx @free-search/mcp@0.5.2 log status
+npx @free-search/mcp@0.5.2 log off      # default
 
 # or write the config directly (same mechanism, zero dependencies):
 mkdir -p ~/.free-search && echo '{"debugLog": true}' > ~/.free-search/config.json

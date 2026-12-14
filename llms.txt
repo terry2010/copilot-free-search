@@ -12,7 +12,7 @@ This repo is the **GitHub Copilot CLI** integration — a portable Agent Plugins
 - **Cline** → `cline-free-search` · **Claude Code** → `claude-free-search` (flagship, also feeds Codex/Grok marketplaces)
 - **Cursor / Junie / Vibe** → their `*-free-search` sibling repos
 - **Kilo CLI / OpenCode / pi** → `kilo-free-search` / `opencode-free-search` / `pi-free-search` (native in-process plugins, no MCP)
-- **Any other MCP host** → configure `npx -y @free-search/mcp` directly, or use the `free-search` / `free-search-cli` CLI which also has `--mcp` mode
+- **Any other MCP host** → configure `npx -y @free-search/mcp@0.5.2` directly, or use the `free-search` / `free-search-cli` CLI which also has `--mcp` mode
 
 ## Tool names on the wire
 
@@ -23,7 +23,7 @@ This plugin exposes **bare names** `search` / `fetch` / `probe` via `FS_TOOL_*` 
 - `copilot plugin install terry2010/copilot-free-search`
 - Verify: `copilot plugin list` shows free-search; `copilot mcp list` shows it under Plugin servers
 - Manual/portable: the `mcpServers.free-search` entry in mcp.json works in any Agent Plugins 1.0-compatible client
-- Pin policy: floating `@free-search/mcp` (no version) tracks shell updates automatically; pin `@x.y.z` for a frozen snapshot
+- Pin policy: this plugin pins `@free-search/mcp@0.5.2` for reproducible installs; bump the pin on each canonical-shell release
 
 ## Use
 
@@ -37,7 +37,7 @@ This plugin exposes **bare names** `search` / `fetch` / `probe` via `FS_TOOL_*` 
 - 25 keyless engines; engines that soft-block or rate-limit cool down automatically
 - Fan-out mode (`engine:"all"`) queries every healthy engine at once and ranks consensus results first — heavy weapon, use sparingly
 - Honors HTTP_PROXY/HTTPS_PROXY/NO_PROXY (incl. lowercase) for engine traffic — required in CN-style networks
-- Debug log (off by default): `npx @free-search/mcp log on|status|off` or `{"debugLog": true}` in `~/.free-search/config.json` — one toggle covers every host
+- Debug log (off by default): `npx @free-search/mcp@0.5.2 log on|status|off` or `{"debugLog": true}` in `~/.free-search/config.json` — one toggle covers every host
 - Live per-engine health probe built in — ask the agent which search engines are alive in your network
 - Zero telemetry, zero accounts, zero keys for the keyless tier; optional engine keys only widen coverage
 
