@@ -58,9 +58,9 @@ Only the **query text** you ask the agent to search (plus an optional language/m
 
 **Your controls**: pin one engine per call (`engine` param), reorder or disable engines via `chain`/`disabledEngines` in `~/.free-search/config.json`, repoint any endpoint through its `FS_*_URL` env var, or route through your own proxy. Each endpoint is a separate third-party service governed by its own privacy policy — queries sent to them carry the same exposure as any web request.
 
-## Why this plugin — Copilot CLI has no search
+## Why this plugin — consensus on top of built-in search
 
-Copilot CLI ships a built-in `web_fetch` but **no web search at all** — this plugin is the only search capability on the table, and it brings more than a single backend could:
+Copilot CLI ships built-in `web_fetch` and `web_search` (served by GitHub's MCP server — a single AI-answer pipeline). This plugin adds what one backend can't:
 
 - **Consensus** — one backend can't answer "how many independent engines agree on this?" `engine: "all"` fans out to every healthy engine and ranks cross-validated URLs first.
 - **Failure transparency** — `probe` shows the live battlefield: which engines are rate-limited, bot-walled or healthy right now.

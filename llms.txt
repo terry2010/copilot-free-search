@@ -2,7 +2,7 @@
 
 > GitHub Copilot CLI plugin for keyless multi-engine web search — free search/fetch/probe tools, no API keys. Part of the free-search family.
 
-In plain words: this plugin gives GitHub Copilot CLI real web search for free. Copilot CLI ships a built-in web_fetch but no web search — this plugin is the only search capability on the table.
+In plain words: this plugin gives GitHub Copilot CLI multi-engine web search for free. Copilot CLI's built-in `web_search` is a single AI-answer pipeline via GitHub's MCP server — this plugin adds 25-engine consensus verification, failure transparency, and zero-key access that also works with BYOK local models.
 
 ## Which package?
 
